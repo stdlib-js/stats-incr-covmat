@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-11-20)
+## Unreleased (2026-12-31)
 
 <section class="commits">
 
@@ -12,6 +12,7 @@
 
 <details>
 
+-   [`19e791d`](https://github.com/stdlib-js/stdlib/commit/19e791d3d4745e12d4de5f8a105804a4abce40eb) - **docs:** fix missing line breaks in LaTeX derivations [(#17420)](https://github.com/stdlib-js/stdlib/pull/17420) _(by Ujjwal Verma)_
 -   [`6e5ec46`](https://github.com/stdlib-js/stdlib/commit/6e5ec4600873d4c2d9e997184b7238df68f8104c) - **test:** migrate `stats/incr/covmat` to ULP-based assertions [(#15342)](https://github.com/stdlib-js/stdlib/pull/15342) _(by Athan Reines)_
 -   [`a07ad1c`](https://github.com/stdlib-js/stdlib/commit/a07ad1c13b9d2428b8897f47c6c78c6bfb0a235d) - **bench:** refactor to use string interpolation in `stats/incr` [(#11394)](https://github.com/stdlib-js/stdlib/pull/11394) _(by Karan Anand)_
 
@@ -25,10 +26,11 @@
 
 ### Contributors
 
-A total of 2 people contributed to this release. Thank you to the following contributors:
+A total of 3 people contributed to this release. Thank you to the following contributors:
 
 -   Athan Reines
 -   Karan Anand
+-   Ujjwal Verma
 
 </section>
 
